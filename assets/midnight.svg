@@ -61,7 +61,7 @@
 <use xlink:href="#star" fill="#ffed69" transform="translate(956 169) scale(0.75)" class="spark" style="animation-delay:-2.1s"/>
 <use xlink:href="#star" fill="#ffed69" transform="translate(1110 389) scale(0.62)" class="spark" style="animation-delay:-0.3s"/>
 <use xlink:href="#star" fill="#9dffbf" transform="translate(856 101) scale(0.37)" class="spark" style="animation-delay:-2.4s"/>
-<use xlink:href="#star" fill="#ffed69" transform="translate(1010 250) scale(0.45)" class="spark" style="animation-delay:-0.5s"/>
+<use xlink:href="#star" fill="#ffed69" transform="translate(1080 205) scale(0.45)" class="spark" style="animation-delay:-0.5s"/>
 <use xlink:href="#star" fill="#ffed69" transform="translate(1229 541) scale(0.39)" class="spark" style="animation-delay:-2.6s"/>
 <use xlink:href="#star" fill="#9dffbf" transform="translate(1969 503) scale(0.65)" class="spark" style="animation-delay:-0.8s"/>
 <use xlink:href="#star" fill="#ffed69" transform="translate(1770 390) scale(0.37)" class="spark" style="animation-delay:-2.9s"/>
@@ -72,8 +72,8 @@
 <use xlink:href="#star" fill="#9dffbf" transform="translate(1181 660) scale(0.42)" class="spark" style="animation-delay:-1.6s"/>
 <use xlink:href="#star" fill="#ffed69" transform="translate(591 77) scale(0.46)" class="spark" style="animation-delay:-3.7s"/>
 <g transform="translate(1190 5)"><g class="leaf" style="animation-duration:11s;animation-delay:-4.5s"><use xlink:href="#wind" transform="scale(5)"/></g></g>
-<g transform="translate(286 0)"><g class="leaf" style="animation-duration:12s;animation-delay:-1.8s"><use xlink:href="#wind" transform="scale(4)"/></g></g>
+<g transform="translate(112 0)"><g class="leaf" style="animation-duration:12s;animation-delay:-1.8s"><use xlink:href="#wind" transform="scale(4)"/></g></g>
 <g transform="translate(2084 84)"><g class="leaf" style="animation-duration:13s;animation-delay:-8.2s"><use xlink:href="#wind" transform="scale(4)"/></g></g>
 <g transform="translate(111 211)"><g class="leaf" style="animation-duration:14s;animation-delay:-4.6s"><use xlink:href="#wind" transform="scale(4)"/></g></g>
-<g transform="translate(1071 172)"><g class="leaf" style="animation-duration:15s;animation-delay:-12.4s"><use xlink:href="#wind" transform="scale(3)"/></g></g>
+<g transform="translate(1350 172)"><g class="leaf" style="animation-duration:15s;animation-delay:-12.4s"><use xlink:href="#wind" transform="scale(3)"/></g></g>
 </g></svg>
