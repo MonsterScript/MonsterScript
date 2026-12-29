@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="134" viewBox="0 0 530 134" role="img" aria-labelledby="title desc">
+<title id="title">Treasure chests</title><desc id="desc">Custom loot and drop rates for FiveM, in Lua.</desc>
+<style>
+@keyframes shine{0%,100%{opacity:.18}50%{opacity:1}}
+@keyframes hop{0%,100%{transform:translateY(1px)}50%{transform:translateY(-4px)}}
+.item{animation:hop 3.8s ease-in-out infinite;animation-delay:-1.4s}
+.star{animation:shine 2.5s infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect y="1" width="530" height="133" fill="#164f42" rx="19"/>
+<rect x="2" y="2" width="526" height="123" fill="#a0ebc7" rx="17"/>
+<rect x="7" y="7" width="516" height="113" stroke="#fcffdc" stroke-width="3" opacity=".7" fill="none" rx="13"/>
+<path d="M34 101h75v6H34z" fill="#207446" opacity=".23"/>
+<g class="item"><g transform="translate(24 24) scale(4.1)"><path fill="#142f2c" d="M6 0h13v1h-13ZM4 1h2v1h-2ZM19 1h2v1h-2ZM3 2h1v1h-1ZM7 2h2v1h-2ZM16 2h2v1h-2ZM21 2h1v1h-1ZM2 3h1v1h-1ZM6 3h1v1h-1ZM9 3h1v1h-1ZM15 3h1v1h-1ZM18 3h1v1h-1ZM22 3h1v1h-1ZM1 4h1v1h-1ZM5 4h1v1h-1ZM10 4h1v1h-1ZM15 4h1v1h-1ZM19 4h1v1h-1ZM22 4h1v1h-1ZM1 5h1v1h-1ZM5 5h1v1h-1ZM10 5h1v1h-1ZM15 5h1v1h-1ZM19 5h1v1h-1ZM22 5h1v1h-1ZM1 6h1v1h-1ZM5 6h1v1h-1ZM10 6h1v1h-1ZM15 6h1v1h-1ZM19 6h1v1h-1ZM22 6h1v1h-1ZM1 7h22v1h-22ZM1 8h1v1h-1ZM22 8h1v1h-1ZM1 9h1v1h-1ZM9 9h1v1h-1ZM15 9h1v1h-1ZM22 9h1v1h-1ZM1 10h8v1h-8ZM16 10h7v1h-7ZM1 11h1v1h-1ZM4 11h1v1h-1ZM8 11h1v1h-1ZM11 11h3v1h-3ZM16 11h1v1h-1ZM20 11h1v1h-1ZM22 11h1v1h-1ZM1 12h1v1h-1ZM4 12h1v1h-1ZM8 12h1v1h-1ZM12 12h1v1h-1ZM16 12h1v1h-1ZM20 12h1v1h-1ZM22 12h1v1h-1ZM1 13h1v1h-1ZM4 13h1v1h-1ZM8 13h2v1h-2ZM15 13h2v1h-2ZM20 13h1v1h-1ZM22 13h1v1h-1ZM1 14h1v1h-1ZM4 14h1v1h-1ZM10 14h5v1h-5ZM20 14h1v1h-1ZM22 14h1v1h-1ZM1 15h1v1h-1ZM4 15h1v1h-1ZM20 15h1v1h-1ZM22 15h1v1h-1ZM1 16h1v1h-1ZM5 16h15v1h-15ZM22 16h1v1h-1ZM1 17h1v1h-1ZM22 17h1v1h-1ZM2 18h1v1h-1ZM21 18h1v1h-1ZM3 19h18v1h-18Z"/><path fill="#fff7a5" d="M6 1h13v1h-13ZM4 2h2v1h-2ZM9 2h7v1h-7ZM19 2h2v1h-2ZM3 3h2v1h-2ZM20 3h2v1h-2ZM2 8h20v1h-20ZM10 9h5v1h-5ZM12 10h1v1h-1ZM2 17h2v1h-2ZM21 17h1v1h-1Z"/><path fill="#ffc938" d="M6 2h1v1h-1ZM18 2h1v1h-1ZM5 3h1v1h-1ZM19 3h1v1h-1ZM2 4h3v1h-3ZM20 4h2v1h-2ZM2 5h3v1h-3ZM20 5h2v1h-2ZM2 6h2v1h-2ZM21 6h1v1h-1ZM2 9h7v1h-7ZM16 9h6v1h-6ZM9 10h3v1h-3ZM13 10h3v1h-3ZM9 11h2v1h-2ZM14 11h2v1h-2ZM10 12h2v1h-2ZM13 12h2v1h-2ZM12 13h1v1h-1ZM2 16h3v1h-3ZM20 16h2v1h-2ZM4 17h17v1h-17Z"/><path fill="#954228" d="M7 3h2v1h-2ZM16 3h2v1h-2ZM6 4h1v1h-1ZM9 4h1v1h-1ZM16 4h1v1h-1ZM18 4h1v1h-1ZM6 5h1v1h-1ZM9 5h1v1h-1ZM16 5h1v1h-1ZM18 5h1v1h-1ZM6 6h1v1h-1ZM9 6h1v1h-1ZM16 6h1v1h-1ZM18 6h1v1h-1ZM2 11h2v1h-2ZM21 11h1v1h-1ZM2 12h1v1h-1ZM2 13h1v1h-1ZM2 14h1v1h-1ZM2 15h2v1h-2ZM21 15h1v1h-1Z"/><path fill="#ce702b" d="M10 3h5v1h-5ZM7 4h2v1h-2ZM17 4h1v1h-1ZM7 5h2v1h-2ZM17 5h1v1h-1ZM4 6h1v1h-1ZM7 6h2v1h-2ZM17 6h1v1h-1ZM20 6h1v1h-1ZM7 11h1v1h-1ZM17 11h1v1h-1ZM3 12h1v1h-1ZM7 12h1v1h-1ZM9 12h1v1h-1ZM15 12h1v1h-1ZM17 12h1v1h-1ZM21 12h1v1h-1ZM3 13h1v1h-1ZM7 13h1v1h-1ZM10 13h2v1h-2ZM13 13h2v1h-2ZM17 13h1v1h-1ZM21 13h1v1h-1ZM3 14h1v1h-1ZM7 14h3v1h-3ZM15 14h3v1h-3ZM21 14h1v1h-1ZM3 18h18v1h-18Z"/><path fill="#ad4d2d" d="M11 4h4v1h-4ZM11 5h4v1h-4ZM11 6h4v1h-4ZM6 11h1v1h-1ZM18 11h1v1h-1ZM5 12h2v1h-2ZM18 12h2v1h-2ZM5 13h2v1h-2ZM18 13h2v1h-2ZM5 14h2v1h-2ZM18 14h2v1h-2ZM5 15h15v1h-15Z"/><path fill="#ffab42" d="M5 11h1v1h-1ZM19 11h1v1h-1Z"/></g></g>
+<path class="star" d="M111 21h4v6h6v4h-6v6h-4v-6h-6v-4h6zM23 70h4v5h5v4h-5v5h-4v-5h-5v-4h5z" fill="#ffffdd"/>
+<g font-family="Consolas,Menlo,'Liberation Mono',monospace" fill="#073c36">
+<text x="143" y="59" font-size="35" font-weight="bold" letter-spacing="-1">Treasure chests</text>
+<text x="144" y="92" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#1c5441">Custom loot and drop rates</text>
+</g>
+<path fill="#15654a" d="M473 35h27v27h-7V47l-20 20-5-5 20-20h-15Z"/>
+</svg>

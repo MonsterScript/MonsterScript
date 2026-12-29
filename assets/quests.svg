@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="134" viewBox="0 0 530 134" role="img" aria-labelledby="title desc">
+<title id="title">Quest board</title><desc id="desc">Hourly and daily missions for FiveM, in Lua.</desc>
+<style>
+@keyframes shine{0%,100%{opacity:.18}50%{opacity:1}}
+@keyframes hop{0%,100%{transform:translateY(1px)}50%{transform:translateY(-4px)}}
+.item{animation:hop 3.8s ease-in-out infinite;animation-delay:-0.0s}
+.star{animation:shine 2.5s infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect y="1" width="530" height="133" fill="#164f42" rx="19"/>
+<rect x="2" y="2" width="526" height="123" fill="#c6f5a6" rx="17"/>
+<rect x="7" y="7" width="516" height="113" stroke="#fcffdc" stroke-width="3" opacity=".7" fill="none" rx="13"/>
+<path d="M34 101h75v6H34z" fill="#207446" opacity=".23"/>
+<g class="item"><g transform="translate(25 16) scale(3.73)"><path fill="#123932" d="M4 0h15v1h-15ZM3 1h1v1h-1ZM18 1h2v1h-2ZM2 2h1v1h-1ZM20 2h1v1h-1ZM2 3h1v1h-1ZM20 3h1v1h-1ZM2 4h1v1h-1ZM5 4h11v1h-11ZM20 4h1v1h-1ZM2 5h1v1h-1ZM5 5h1v1h-1ZM15 5h1v1h-1ZM19 5h1v1h-1ZM3 6h3v1h-3ZM16 6h3v1h-3ZM5 7h1v1h-1ZM17 7h1v1h-1ZM5 8h1v1h-1ZM17 8h1v1h-1ZM5 9h1v1h-1ZM17 9h1v1h-1ZM5 10h1v1h-1ZM17 10h1v1h-1ZM5 11h1v1h-1ZM17 11h1v1h-1ZM5 12h1v1h-1ZM17 12h1v1h-1ZM5 13h1v1h-1ZM17 13h1v1h-1ZM4 14h11v1h-11ZM17 14h3v1h-3ZM3 15h1v1h-1ZM12 15h3v1h-3ZM18 15h3v1h-3ZM2 16h1v1h-1ZM11 16h1v1h-1ZM20 16h2v1h-2ZM2 17h1v1h-1ZM10 17h1v1h-1ZM21 17h1v1h-1ZM2 18h1v1h-1ZM10 18h1v1h-1ZM20 18h1v1h-1ZM3 19h9v1h-9ZM20 19h2v1h-2ZM10 20h1v1h-1ZM12 20h1v1h-1ZM19 20h1v1h-1ZM21 20h1v1h-1ZM10 21h1v1h-1ZM13 21h6v1h-6ZM21 21h1v1h-1ZM10 22h1v1h-1ZM14 22h1v1h-1ZM17 22h1v1h-1ZM21 22h1v1h-1ZM10 23h1v1h-1ZM12 23h2v1h-2ZM18 23h2v1h-2ZM21 23h1v1h-1ZM10 24h2v1h-2ZM20 24h2v1h-2Z"/><path fill="#fff9d4" d="M4 1h14v1h-14ZM3 2h1v1h-1ZM19 2h1v1h-1ZM3 3h1v1h-1ZM19 3h1v1h-1ZM16 4h1v1h-1ZM19 4h1v1h-1ZM6 5h9v1h-9ZM8 8h7v1h-7ZM14 9h1v1h-1ZM8 10h7v1h-7ZM14 11h1v1h-1ZM8 12h7v1h-7ZM12 13h5v1h-5ZM4 15h8v1h-8ZM3 16h1v1h-1ZM3 17h1v1h-1ZM3 18h1v1h-1Z"/><path fill="#f7cf78" d="M4 2h15v1h-15ZM17 3h2v1h-2ZM4 4h1v1h-1ZM17 4h1v1h-1ZM4 5h1v1h-1ZM16 5h1v1h-1ZM6 6h10v1h-10ZM6 7h2v1h-2ZM15 7h2v1h-2ZM6 8h2v1h-2ZM15 8h2v1h-2ZM6 9h2v1h-2ZM13 9h1v1h-1ZM15 9h2v1h-2ZM6 10h2v1h-2ZM15 10h2v1h-2ZM6 11h2v1h-2ZM15 11h2v1h-2ZM6 12h2v1h-2ZM15 12h2v1h-2ZM6 13h2v1h-2ZM15 14h2v1h-2ZM4 16h7v1h-7ZM5 17h5v1h-5Z"/><path fill="#cf8b42" d="M4 3h13v1h-13ZM3 4h1v1h-1ZM18 4h1v1h-1ZM3 5h1v1h-1ZM17 5h2v1h-2ZM8 7h7v1h-7ZM4 17h1v1h-1ZM4 18h6v1h-6Z"/><path fill="#a3653a" d="M8 9h1v1h-1ZM12 9h1v1h-1ZM8 11h1v1h-1ZM13 11h1v1h-1ZM8 13h1v1h-1ZM11 13h1v1h-1Z"/><path fill="#8b422a" d="M9 9h3v1h-3ZM9 11h4v1h-4ZM9 13h2v1h-2ZM11 20h1v1h-1ZM20 20h1v1h-1ZM11 21h1v1h-1ZM20 21h1v1h-1ZM13 22h1v1h-1ZM18 22h1v1h-1Z"/><path fill="#f35c43" d="M15 15h3v1h-3ZM12 16h4v1h-4ZM17 16h3v1h-3ZM11 17h2v1h-2ZM14 17h4v1h-4ZM20 17h1v1h-1ZM11 18h1v1h-1ZM15 18h1v1h-1ZM19 18h1v1h-1ZM12 19h1v1h-1ZM15 19h1v1h-1ZM19 19h1v1h-1ZM13 20h6v1h-6ZM12 21h1v1h-1ZM19 21h1v1h-1ZM11 22h2v1h-2ZM19 22h2v1h-2ZM11 23h1v1h-1ZM20 23h1v1h-1Z"/><path fill="#ffb764" d="M16 16h1v1h-1ZM13 17h1v1h-1Z"/><path fill="#b73632" d="M18 17h2v1h-2ZM12 18h3v1h-3ZM16 18h3v1h-3ZM13 19h2v1h-2ZM16 19h3v1h-3Z"/></g></g>
+<path class="star" d="M111 21h4v6h6v4h-6v6h-4v-6h-6v-4h6zM23 70h4v5h5v4h-5v5h-4v-5h-5v-4h5z" fill="#ffffdd"/>
+<g font-family="Consolas,Menlo,'Liberation Mono',monospace" fill="#073c36">
+<text x="143" y="59" font-size="35" font-weight="bold" letter-spacing="-1">Quest board</text>
+<text x="144" y="92" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#1c5441">Hourly and daily missions</text>
+</g>
+<path fill="#15654a" d="M473 35h27v27h-7V47l-20 20-5-5 20-20h-15Z"/>
+</svg>

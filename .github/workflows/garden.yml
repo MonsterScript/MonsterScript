@@ -1,0 +1,36 @@
+name: Grow the contribution garden
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/garden.yml'
+      - 'scripts/*_garden.py'
+  schedule:
+    - cron: '17 1 * * *' # 08:17 in Vietnam
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: contribution-garden
+
+jobs:
+  garden:
+    if: github.repository == 'MonsterScript/MonsterScript' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw the last twelve weeks
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_garden.py
+      - name: Save changes to the garden only
+        run: |
+          git add -- assets/garden.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Grow the contribution garden'
+          git push origin HEAD:main
